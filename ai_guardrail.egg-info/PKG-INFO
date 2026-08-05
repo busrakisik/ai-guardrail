@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: ai-guardrail
+Version: 0.1.0
+Summary: Lightweight Prompt Injection & Guardrail Security Module for LLMs
+Author: AIGuardrailTeam
+Requires-Python: >=3.9
+Requires-Dist: pydantic>=2.6.0
+Dynamic: author
+Dynamic: requires-dist
+Dynamic: requires-python
+Dynamic: summary
